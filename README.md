@@ -1,4 +1,3 @@
-<img width="231" height="147" alt="479064444-bca9a220-69a0-4353-86a2-8b1237e7c42e" src="https://github.com/user-attachments/assets/24975ef6-e4e7-4a1b-82bc-2e2be7d3ccb4" />
 # OS-Linux-commands-Shell-scripting
 Operating systems Lab exercise
 # Linux commands-Shell scripting
